@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "jobspy-google"
-version = "1.0.0"
+version = "1.0.1"
 description = "JobSpy's scrape_jobs with a working Google Jobs source: same arguments and DataFrame, site_name='google' returns jobs again."
 readme = "README.md"
 license = { text = "MIT" }

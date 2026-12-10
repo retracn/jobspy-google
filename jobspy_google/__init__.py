@@ -10,4 +10,4 @@ Set APIFY_TOKEN (free account: https://console.apify.com/sign-up) or pass apify_
 from ._scrape import DESIRED_ORDER, scrape_jobs
 
 __all__ = ["scrape_jobs", "DESIRED_ORDER"]
-__version__ = "1.0.0"
+__version__ = "1.0.1"
