@@ -12,7 +12,7 @@
 ## Install
 
 ```bash
-pip install git+https://github.com/retracn/jobspy-google
+pip install jobspy-google   # or: pip install git+https://github.com/retracn/jobspy-google
 ```
 
 You need an Apify API token for the Google part: create a [free Apify account](https://console.apify.com/sign-up), copy the token from [Settings → API & Integrations](https://console.apify.com/settings/integrations) and set `APIFY_TOKEN`, or pass `apify_token="..."`.
